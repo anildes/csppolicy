@@ -1,0 +1,115 @@
+/* ============================= */
+/* Base layout                   */
+/* ============================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #222;
+}
+
+h1, h2, h3 {
+    margin-top: 0.5em;
+    margin-bottom: 0.4em;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* ============================= */
+/* Form styling                  */
+/* ============================= */
+
+form {
+    margin-top: 10px;
+}
+
+input[type="text"] {
+    padding: 6px 8px;
+    font-size: 14px;
+    width: 240px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+input[type="submit"] {
+    padding: 6px 12px;
+    margin-left: 8px;
+    font-size: 14px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #256628;
+}
+
+/* ============================= */
+/* Dashboard section             */
+/* ============================= */
+
+.dashboard {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #f7f7f7;
+    border-left: 4px solid #2e7d32;
+    font-size: 14px;
+}
+
+/* ============================= */
+/* Footer styling                */
+/* ============================= */
+
+.system-footer {
+    margin-top: 40px;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #555;
+}
+
+.footer-container {
+    display: block;
+}
+
+.footer-container a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.footer-container a:hover {
+    text-decoration: underline;
+}
+
+.env-info {
+    margin-top: 6px;
+}
+
+.debug-panel {
+    margin-top: 10px;
+    background-color: #f3f3f3;
+    padding: 8px;
+    border-left: 3px solid #999;
+}
+
+/* ============================= */
+/* Security proof banner         */
+/* (inserted by security-audit.js) */
+/* ============================= */
+
+.audit-banner {
+    margin-top: 10px;
+    padding: 8px;
+    background-color: #e8f5e9;
+    border-left: 4px solid #2e7d32;
+    font-size: 13px;
+}body {
+    font-family: Arial;
+}
